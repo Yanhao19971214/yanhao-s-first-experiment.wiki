@@ -1,6 +1,3 @@
-Welcome to the yanhao-s-first-experiment wiki!
-This is my first experiment's code:
-
 #include <IRremote.h>
 #include <U8glib.h>
 #define INTERVAL_LCD             20             //定义OLED刷新时间间隔  
